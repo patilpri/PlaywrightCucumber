@@ -1,0 +1,9 @@
+node_modules/
+target/
+allure-results/
+allure-report/
+.env
+.DS_Store
+*.log
+playwright-report/
+test-results/

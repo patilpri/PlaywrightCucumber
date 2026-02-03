@@ -1,0 +1,27 @@
+{
+  "name": "playwrightcucumber",
+  "version": "1.0.0",
+  "description": "> - digital-loyalty-release-managers",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:reports": "npm run test && npm run generate:all-reports",
+    "generate:all-reports": "npm run multiple:report && npm run allure:generate",
+    "multiple:report": "node utils/multiple-report-generator.js",
+    "open:multiple-report": "start target/multiple-cucumber-html-report/index.html",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.58.0",
+    "@types/node": "24.5.2",
+    "allure-cucumberjs": "3.4.1",
+    "cucumberjs-playwright-reporter": "2.0.3",
+    "multiple-cucumber-html-reporter": "3.9.3"
+  }
+}

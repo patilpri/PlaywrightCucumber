@@ -1,0 +1,13 @@
+{
+    "HomePage": {
+        "url": "https://www-qa2.safeway.com/",
+        "dealsplususername": "",
+        "dealsplususerPassword": ""
+    },
+
+    "testoffers":{
+        "PDoffer": 1234,
+        "SCoffer": 23456
+    }
+    
+}
